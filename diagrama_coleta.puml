@@ -1,0 +1,31 @@
+@startuml
+title Sistema de Coleta Sustentável
+
+actor "Cidadão" as C
+actor "Motorista de Coleta" as M
+actor "Administrador" as A
+
+usecase "Solicitar coleta" as UC1
+usecase "Registrar ponto de coleta" as UC2
+usecase "Visualizar rota de coleta" as UC3
+usecase "Gerar relatório ambiental" as UC4
+
+C --> UC1
+A --> UC2
+M --> UC3
+A --> UC4
+
+@enduml
+
+/'Explicação dos Atores'/
+
+/'Cidadão: Pessoa que solicita a coleta de resíduos recicláveis.'/
+/'Motorista de Coleta: Profissional responsável por realizar a coleta dos resíduos.'/
+/'Administrador: Pessoa que cuida do
+   sistema, registrando pontos de coleta e gerando relatórios.'/
+
+/'Explicação dos Casos de Uso'/
+/'Solicitar coleta: Permite que o cidadão peça a coleta de resíduos recicláveis.'/
+/'Registrar ponto de coleta: Permite que o administrador cadastre novos pontos de coleta.'/
+/'Visualizar rota de coleta: Permite que o motorista veja a rota para realizar a coleta.'/
+/'Gerar relatório ambiental: Permite que o administrador crie relatórios sobre a coleta.'/
